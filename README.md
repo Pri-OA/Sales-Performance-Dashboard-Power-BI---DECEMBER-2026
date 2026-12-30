@@ -4,6 +4,9 @@
 
 An interactive Power BI project designed to analyse sales performance, revenue trends, seller productivity and target achievement across 2021–2023.
 
+- Project period: November 2025 – December 2026
+- Status: Completed (only if you have finished the project)
+
 The project uses a dimensional data model (star schema), DAX measures and time-intelligence calculations to transform sales and target data into actionable commercial insights. It provides visibility into revenue performance, identifies target gaps and evaluates contributions across sellers, managers, products and segments.
 
 > **Data Note:** This project uses a sample dataset for learning and portfolio demonstration purposes. It does not represent real company data.
